@@ -64,6 +64,8 @@ host-keyword, okemby
 # 这只猫emby
 host, eb.zzm.li
 host-suffix, zzm.li
+host-suffix, ftp2.eu.org
+host-suffix, covh.eu.org
 
 # 南瓜音乐服
 host, nangua.de
@@ -72,4 +74,7 @@ host, qiandu.de
 # 非越
 host, cf.sfcj.org
 host, media.emby.pro
+
+# 乐蛙
+host, emby.taotu.ink
 
