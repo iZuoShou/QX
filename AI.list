@@ -1,0 +1,98 @@
+
+# =========================================================
+# 01. ChatGPT / OpenAI
+# =========================================================
+
+# 主站及 API
+HOST-SUFFIX,openai.com,US
+HOST-SUFFIX,chatgpt.com,US
+HOST-SUFFIX,oaistatic.com,US
+HOST-SUFFIX,oaiusercontent.com,US
+HOST-SUFFIX,oaistatsig.com,US
+HOST-SUFFIX,openaimerge.com,US
+HOST-SUFFIX,openai.org,US
+
+# 登录、认证及账户
+HOST-SUFFIX,auth.openai.com,US
+HOST,auth0.openai.com,US
+HOST,setup.auth.openai.com,US
+HOST,auth0.com,US
+
+# WorkOS 身份验证
+HOST-SUFFIX,workos.com,US
+HOST-SUFFIX,workoscdn.com,US
+HOST,forwarder.workos.com,US
+HOST,frontend-apps-multi-region.workos.com,US
+HOST,setup.workos.com,US
+HOST,cdn.workos.com,US
+HOST,images.workoscdn.com,US
+HOST,workos.imgix.net,US
+
+# ChatGPT 应用接口
+HOST,chat.openai.com,US
+HOST,ios.chat.openai.com,US
+HOST,android.chat.openai.com,US
+HOST,desktop.chat.openai.com,US
+HOST,tcr9i.chat.openai.com,US
+HOST,ws.chatgpt.com,US
+
+# 图片、文件及内容
+HOST,cdn.openaimerge.com,US
+HOST,cdn.platform.openai.com,US
+HOST-SUFFIX,files.oaiusercontent.com,US
+
+# 安全验证
+HOST,challenges.cloudflare.com,US
+HOST,humb.apple.com,US
+HOST-SUFFIX,arkoselabs.com,US
+
+# 消息及客服
+HOST-SUFFIX,intercom.io,US
+HOST-SUFFIX,intercomcdn.com,US
+HOST,js.intercomcdn.com,US
+HOST-SUFFIX,ct.sendgrid.net,US
+HOST-SUFFIX,sendgrid.net,US
+
+# 监控及日志
+HOST-SUFFIX,sentry.io,US
+HOST,o207216.ingest.sentry.io,US
+HOST,o33249.ingest.sentry.io,US
+HOST-SUFFIX,datadoghq.com,US
+HOST,rum.browser-intake-datadoghq.com,US
+
+# 支付
+HOST,js.stripe.com,US
+
+
+# =========================================================
+# 02. Muse / Meta AI
+# =========================================================
+
+# Muse 主站及 API
+HOST-SUFFIX,muse.ai,US
+
+# Meta AI
+HOST-SUFFIX,meta.ai,US
+HOST-SUFFIX,meta.com,US
+
+# Meta 账户及认证
+HOST,auth.meta.com,US
+HOST,connect.facebook.net,US
+
+# Muse 登录及关联接口
+HOST-SUFFIX,facebook.com,US
+HOST-SUFFIX,facebook.net,US
+HOST-SUFFIX,fb.com,US
+HOST-SUFFIX,fb.me,US
+HOST-SUFFIX,fbcdn.net,US
+HOST-SUFFIX,fbcdn.com,US
+HOST-SUFFIX,fbsbx.com,US
+
+# Meta 图片、文件及静态资源
+HOST-SUFFIX,cdninstagram.com,US
+HOST-SUFFIX,facebookmail.com,US
+
+# Meta AI 相关基础设施
+HOST-SUFFIX,metausercontent.com,US
+HOST-SUFFIX,metacdn.com,US
+HOST-SUFFIX,metaapis.com,US
